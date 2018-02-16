@@ -2,8 +2,7 @@ This is the landing point for version and release information.
 
 ## Releases
 
-###2018-02-09
-
+### 2018-02-09
 WinLua is pleased to announce our initial project release 1.0218.a. This initial release provides installers for Lua versions 5.1 and 5.3 in 32 and 64 bit. All four installers can live side but side with some caveats. For more information, please see [Release Notes for Revision 1](Revision-1). 
 
 ## Release Process
