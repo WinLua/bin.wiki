@@ -1,4 +1,4 @@
-The WinLua project is pleased to announce WinLua installers version 1.0. The WinLua installers are available for Lua 5.1 and 5.3 in both 32 and 64 bit editions and supports side by side installation with some caveates (see below). 
+The WinLua project is pleased to announce WinLua installers Revision 1.0 (1.0218.a). The WinLua installers are available for Lua 5.1 and 5.3 in both 32 and 64 bit editions and supports side by side installation with some caveates (see below). 
 
 ### What is included:
 - Lua as created by Lua.org. The Lua version is reflected in the WinLua installation. 
