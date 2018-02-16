@@ -1,7 +1,10 @@
 This is the landing point for version and release information.
 
 ## Releases
-2018-02-09 : WinLua is pleased to announce our initial project release 1.0218.a. This initial release provides installers for Lua versions 5.1 and 5.3 in 32 and 64 bit. All four installers can live side but side with some caveats. For more information, please see [Release Notes for Revision 1](Revision-1). 
+
+###2018-02-09
+
+WinLua is pleased to announce our initial project release 1.0218.a. This initial release provides installers for Lua versions 5.1 and 5.3 in 32 and 64 bit. All four installers can live side but side with some caveats. For more information, please see [Release Notes for Revision 1](Revision-1). 
 
 ## Release Process
 The WinLua project seeks regular release intervals. Initial development will be haphazard so releases will be spontaneous. The goal is to create regular point releases every 3 months where necessary, and scheduled releases semi-annually. The Project seeks to allow for upgrades of components within Major Releases. Installation upgrades between Major releases is not currently possible, but is a future goal.
