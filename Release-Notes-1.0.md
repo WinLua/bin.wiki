@@ -1,0 +1,1 @@
+This page contains release notes for version 1.0
