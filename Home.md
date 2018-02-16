@@ -1,4 +1,3 @@
-# Home
 This is the landing point for version and release information.
 
 ## Releases
