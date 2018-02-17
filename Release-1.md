@@ -9,7 +9,7 @@ The installer adds the Lua executables to your path, thus making it available fr
 
 ### Caveates:
 
-- The installation order affects the path. The PATH variable can be easily adjusted via standard windows tools. However, if you don't want to change your path, install the version you want to use the most *FIRST*.
+- The installation order affects the path. The PATH variable can be easily adjusted via standard windows tools. However, if you don't want to change your path, install the version you will use from the command line *FIRST*.
 - fetch-luarocks tool is a new script and is not well tested. I haven't been able to get a custom action to run it from the installer. If you'd like to test it, try this:
 
 ```
