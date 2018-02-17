@@ -10,13 +10,13 @@ The WinLua project seeks regular release intervals. Initial development will be 
 
 ## Revisioning
 
-The WinLua project uses a project schedule release strategy. The strategy means there are regular releases from the project that include various components and features such as the Lua installer or the planned .Net integration. Individual component *VERSIONS* are independent of the WinLua *RELEASES* (and each other) but are noted within the release notes and in the installers. WinLua Releases follow a "release.monthyear.patchletter" pattern:
+The WinLua project uses a project schedule release strategy. The strategy means there are regular releases from the project that include various components and features such as the Lua installer or the planned .Net integration. Individual component *VERSIONS* are independent of the WinLua *RELEASES* (and each other) but are noted within the release notes and in the installers. WinLua Releases follow a "release.yearmonth.patchletter" pattern:
 
-* 1.0218.a --> Initial release, February 2018
-* 1.0518.a --> Release one, version May 2018
-* 1.0518.b --> Patch to release one, version May 2018
-* 1.1118.a --> Release one, November 2018 revision
-* 2.0119.1 --> Release two, January 2019
+* 1.1802.a --> Release one, February 2018
+* 1.1805.a --> Release one, May 2018
+* 1.1805.b --> Patch to release one, version May 2018
+* 1.1811.a --> Release one, November 2018 revision
+* 2.1901.1 --> Release two, January 2019
 * ...
 
 
