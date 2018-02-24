@@ -1,6 +1,6 @@
 ## 2018-03-01 - *1803a*
 
-We are pleased to announce the second revision of WinLua R1. Release 1803 includes the sublime C++ wrapper Sol2.   
+We are pleased to announce the second revision of WinLua R1. Release 1803 includes the sublime C++ wrapper Sol2. We now also offer WinLua as merge modules to help you deploy your application.
 
 ### What is included:
 - Lua as created by Lua.org. The Lua version is reflected in the WinLua installation. 
@@ -9,6 +9,8 @@ We are pleased to announce the second revision of WinLua R1. Release 1803 includ
 
 Sol2 abstracts away the need to know anything about the Lua stack and has statistics showing near parallel performance with raw C. The presentation by ThePhD is worth watching and has so far lived up to it's hype. https://www.youtube.com/watch?v=NAox5UsjbUM.
 Using Lua in C++ with Sol2 is an absolute joy.  Sol2 is a header only component so it's distributed as a source file. Hopefully a demo to come shortly. 
+
+Merge Modules can be added to installers to provide component support for binary applications. That means you write your application and when you want to create an installer, you simply add the WinLua merge module and you're ready to go. 
 
 ## 2018-02-09 - *1802a*
 
