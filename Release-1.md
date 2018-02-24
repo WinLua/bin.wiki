@@ -11,17 +11,15 @@ Sol2 abstracts away the need to know anything about the Lua stack and has statis
 Using Lua in C++ with Sol2 is an absolute joy.  Sol2 is a header only component so it's distributed as a source file. Here's a [working demo](https://github.com/RussellHaley/WinLua-Editor/blob/1ccbeaa4b529c8e87c72290b4402b4837554935a/mdiform.cpp#L67) in a qt project. I can't vouch for the quality of the code, but it works. You can also create the [sol2 test.cpp demo](http://sol2.readthedocs.io/en/latest/tutorial/all-the-things.html#opening-a-state) and compile it in the Visual Studio Developer Console with:
 ```
 cl test.cpp "c:\Program Files (x86)\WinLua\Lua\5.3\bin\lua53.lib" /I"C:\Program Files (x86)\WinLua\Lua\5.3\include" 
-test.exe
+OR
 cl test.cpp "c:\Program Files (x86)\WinLua\Lua\5.1\bin\lua51.lib" /I"C:\Program Files (x86)\WinLua\Lua\5.1\include" 
-test.exe
 ```
 For 64 Bin:
 ```
 "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\vcvarsall.bat" amd64
 cl.exe test.cpp "c:\Program Files\WinLua\Lua\5.3\bin\lua53.lib" /I"C:\Program Files\WinLua\Lua\5.3\include"
-test.exe
+OR
 cl.exe test.cpp "c:\Program Files\WinLua\Lua\5.1\bin\lua51.lib" /I"C:\Program Files\WinLua\Lua\5.1\include"
-test.exe
 ```
 __Note: Each Lua Version and Platform (x86/x64) needs to be installed via separate WinLua installers.__
  
