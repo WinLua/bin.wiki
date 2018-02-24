@@ -1,6 +1,6 @@
 ## 2018-03-01 - *1803a*
 
-We are pleased to announce the second revision of WinLua R1. Release 1803 includes the sublime C++ wrapper Sol2. We now also offer WinLua as merge modules to help you deploy your application.
+We are pleased to announce the second revision of WinLua R1. [Release 1803a](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201/1803a) includes the sublime C++ wrapper Sol2. We now also offer WinLua as merge modules to help you deploy your application.
 
 ### What is included:
 - Lua as created by Lua.org. The Lua version is reflected in the WinLua installation. 
@@ -14,7 +14,7 @@ Merge Modules are a form of binary distribution to provide component support to 
 
 ## 2018-02-09 - *1802a*
 
-The WinLua project is pleased to announce WinLua installers Release 1 (1802a). The WinLua installers are available for Lua 5.1 and 5.3 in both 32 and 64 bit editions and supports side by side installation with some caveates (see below). 
+The WinLua project is pleased to announce WinLua installers [Release 1, 1802a](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201/1802a). The WinLua installers are available for Lua 5.1 and 5.3 in both 32 and 64 bit editions and supports side by side installation with some caveates (see below). 
 
 ### What is included:
 - Lua as created by Lua.org. The Lua version is reflected in the WinLua installation. 
