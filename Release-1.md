@@ -10,7 +10,10 @@ We are pleased to announce the second revision of WinLua R1. [Release 1803a](htt
 Sol2 abstracts away the need to know anything about the Lua stack and has statistics showing near parallel performance with raw C. The presentation by ThePhD is worth watching and the library has so far **lived up to it's hype**. https://www.youtube.com/watch?v=NAox5UsjbUM.
 Using Lua in C++ with Sol2 is an absolute joy.  Sol2 is a header only component so it's distributed as a source file. Hopefully a demo to come shortly. 
 
-Merge Modules are a form of binary distribution to provide component support to MSIs. That means after you write your application and want to create *your own* installer, you simply add the WinLua merge module (to your installer) and you're ready to go. 
+Merge Modules are a form of binary distribution to provide component support to MSIs. That means after you write your application and want to create *your own* installer, you simply add the WinLua merge module (to your installer) and you're ready to go. Sweet...
+
+### What's Removed:
+I removed the FetchLuarocks script because it's not a viable way to install something. I'm looking at creating a proper installer with the LuaRocks files and chopping up their Install.bat to help with setting up environment variable. Work in Progress...
 
 ## 2018-02-09 - *1802a*
 
