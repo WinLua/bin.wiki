@@ -2,8 +2,9 @@ This is the landing point for version and release information.
 
 ## Releases
 ### 2018-03-01: 1803a
-[Notes](wiki/Release-1#2018-03-01---1803a) | [Bin](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201)
-### [2018-02-09: 1802a](../wiki/Release-1#2018-02-09---1802a)
+[Notes](wiki/Release-1#2018-03-01---1803a) | [Bin](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201/1803a)
+### 2018-02-09: 1802a
+[Notes](../wiki/Release-1#2018-02-09---1802a) | [Bin](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201/1802a)
 
 ## Release Process
 The WinLua project seeks regular release intervals. Initial development will be haphazard so releases will be spontaneous. The goal is to create regular point releases every 3 months where necessary, and scheduled releases semi-annually. The Project seeks to allow for upgrades of components within Major Releases. Installation upgrades between Major releases is not currently possible, but is a future goal.
