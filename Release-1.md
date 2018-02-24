@@ -14,9 +14,11 @@ cl test.cpp "c:\Program Files (x86)\WinLua\Lua\5.3\bin\lua53.lib" /I"C:\Program 
 OR
 cl test.cpp "c:\Program Files (x86)\WinLua\Lua\5.1\bin\lua51.lib" /I"C:\Program Files (x86)\WinLua\Lua\5.1\include" 
 ```
-For 64 Bin:
+For 64 Bin, run this:
+```"C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\vcvarsall.bat" amd64
 ```
-"C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Auxiliary\Build\vcvarsall.bat" amd64
+Then compile with this:
+```
 cl.exe test.cpp "c:\Program Files\WinLua\Lua\5.3\bin\lua53.lib" /I"C:\Program Files\WinLua\Lua\5.3\include"
 OR
 cl.exe test.cpp "c:\Program Files\WinLua\Lua\5.1\bin\lua51.lib" /I"C:\Program Files\WinLua\Lua\5.1\include"
