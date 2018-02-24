@@ -8,7 +8,7 @@ We are pleased to announce the second revision of WinLua R1. [Revision 1803a](ht
 - [Sol2](http://sol2.readthedocs.io/) version 2.19.4. - Header only hpp file under ...\include\sol2.hpp  
 
 Sol2 abstracts away the need to know anything about the Lua stack and has statistics showing near parallel performance with raw C. The presentation by ThePhD is worth watching and the library has so far **lived up to it's hype**. https://www.youtube.com/watch?v=NAox5UsjbUM.
-Using Lua in C++ with Sol2 is an absolute joy.  Sol2 is a header only component so it's distributed as a source file. Here's a [working demo](https://github.com/RussellHaley/WinLua-Editor/blob/1ccbeaa4b529c8e87c72290b4402b4837554935a/mdiform.cpp#L67) in a qt project. I can't vouch for the quality of the code, but it works. You can also create the sol2 test.cpp demo and compile it in the Visual Studio Developer Console with:
+Using Lua in C++ with Sol2 is an absolute joy.  Sol2 is a header only component so it's distributed as a source file. Here's a [working demo](https://github.com/RussellHaley/WinLua-Editor/blob/1ccbeaa4b529c8e87c72290b4402b4837554935a/mdiform.cpp#L67) in a qt project. I can't vouch for the quality of the code, but it works. You can also create the [sol2 test.cpp demo](http://sol2.readthedocs.io/en/latest/tutorial/all-the-things.html#opening-a-state) and compile it in the Visual Studio Developer Console with:
 ```
 cl test.cpp "c:\Program Files (x86)\WinLua\Lua\5.3\bin\lua53.lib" /I"C:\Program Files (x86)\WinLua\Lua\5.3\include" 
 test.exe
