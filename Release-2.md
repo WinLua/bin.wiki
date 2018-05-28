@@ -31,4 +31,12 @@ Lua 5.1.5  Copyright (C) 1994-2012 Lua.org, PUC-Rio
 WinLua R2 works fine along side other WinLua installations, but the install paths are different so it looks a little wonky in the Program Files\WinLua directory. I am running WinLua R1 5.3 along side WinLua R2. That gives me 5.1, 5.3 and 5.4. 
 
 ### JamPlus
-JamPlus is a build system that understand C, C++ and C#. It's cross platform (though I haven't tested that claim yet) and is really easy for building simple C modules (my use case). I've included the documentation - which is thick to get through - as well as a link to the samples directory in the start menu. Check out the lua-exe sample. Best of all though, Lua is integrated into the build system. I don't have all the details yet myself.
+JamPlus is a build system that understand C, C++ and C#. It's cross platform (though I haven't tested that claim yet) and is really easy for building simple C modules (my use case). It has a very powerful expansion syntax that I'm looking forward to exploring. 
+
+I've included the documentation - which is thick to get through - as well as a link to the samples directory in the start menu. Check out the lua-exe sample. Best of all though, Lua is integrated into the build system. I don't have all the details of that yet myself. The systems been used in very large video game production.
+
+**Check out the samples but read the docs. And always put a space before your semicolon ;**
+
+### LibreSSL
+LibreSSL no longer provides a binary from their download site, though it's simple to build **if you know how to use cmake**. :-/
+I've included an optional installation for the latest build and intend to continue supplying updates. I also provide a stand alone installer for LibreSSL. 
