@@ -9,7 +9,7 @@ We are pleased to announce the second Release of WinLua. [Release 2, 1805c](http
 - [LuaFileSystem](https://keplerproject.github.io/luafilesystem/) (lfs) version 1.7.0 from the Kepler Project.
 - [Sol2](http://sol2.readthedocs.io/) version 2.19.4. - Header only hpp file under ...\include\sol2.hpp  
 - [LibreSSL 2.7.3](https://github.com/libressl-portable/portable) - OpenSSL fork from OpenBSD. I don't yet include luasec, but this is a step in that direction. I also have my eye on luaossl by William Ahern (requires porting).
-- [JamPlus 0.3](http://jamplus.org) - An extension of the Perforce jam build system. Once learned, the syntax is easy for building simple c/c++ modules and has been used in very large production build systems. 
+- [JamPlus 0.3](http://jamplus.org) By Josh Jensen - An extension of the Perforce jam build system. Once learned, the syntax is easy for building simple c/c++ modules and has been used in very large production build systems. 
 
 ### Usage:
 Start menu items are provided for Lua 5.current (5.4.0-work1) and Lua 5.1.5. To call Lua from powershell or cmd:
@@ -29,3 +29,6 @@ Lua 5.1.5  Copyright (C) 1994-2012 Lua.org, PUC-Rio
 
 ### Compatability:
 WinLua R2 works fine along side other WinLua installations, but the install paths are different so it looks a little wonky in the Program Files\WinLua directory. I am running WinLua R1 5.3 along side WinLua R2. That gives me 5.1, 5.3 and 5.4. 
+
+### JamPlus
+JamPlus is a build system that understand C, C++ and C#. It's cross platform (though I haven't tested that claim yet) and is really easy for building simple C modules (my use case). I've included the documentation - which is thick to get through - as well as a link to the samples directory in the start menu. Check out the lua-exe sample. Best of all though, Lua is integrated into the build system. I don't have all the details yet myself.
