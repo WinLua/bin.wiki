@@ -2,7 +2,7 @@
 
 ## 2018-05-27 - *1805c*
 
-We are pleased to announce the second Release of WinLua. [Release 2, 1805c](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201/1805c). R2 is a modification to the stock interpreter, LibreSSL and a cross platform build system for C and C++ that handles dependencies. **Please note this release is very experimental and may... will have bugs.**
+We are pleased to announce the second Release of WinLua. [Release 2, 1805c](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201/1805c). R2 is a modification to the stock interpreter, LibreSSL and a cross platform build system for C and C++ that handles dependencies. This is a 32 bit only release due to installer issues. **Please note this release is very experimental and may... will have bugs.**  
 
 ### What's Included:
 - WinLua 2, which is a mashup of Lua 5.4-work1 and lua 5.1.5. Lua 5.4 has NIL_IN_TABLE turned on, so nils can be inserted into a table to hold the position of the item.
