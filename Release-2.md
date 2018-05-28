@@ -2,11 +2,14 @@
 
 ## 2018-05-27 - *1805c*
 
-We are pleased to announce the second Release of WinLua. [Release 2, 1805c](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201/1805c). R2 is a modification to the stock interpreter, LibreSSL and a cross platform build system for C and C++ that handles dependencies. 
+We are pleased to announce the second Release of WinLua. [Release 2, 1805c](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201/1805c). R2 is a modification to the stock interpreter, LibreSSL and a cross platform build system for C and C++ that handles dependencies. **Please note this release is very experimental and may... will have bugs.**
 
 ### What's Included:
 - WinLua 2, which is a mashup of Lua 5.4-work1 and lua 5.1.5. Lua 5.4 has NIL_IN_TABLE turned on, so nils can be inserted into a table to hold the position of the item. To  
 - [LuaFileSystem](https://keplerproject.github.io/luafilesystem/) (lfs) version 1.7.0 from the Kepler Project.
 - [Sol2](http://sol2.readthedocs.io/) version 2.19.4. - Header only hpp file under ...\include\sol2.hpp  
-- LibreSSL 2.7.3 - OpenSSL fork from OpenBSD. I don't yet include luasec, but this is a step in that direction. I also have my eye on luaossl by William Ahern.
-- JamPlus 0.3 - An extension of the Perforce jam build system. Once learned, the syntax is easy for building simple c/c++ modules and has been used in very large production build systems. 
+- [LibreSSL 2.7.3](https://github.com/libressl-portable/portable) - OpenSSL fork from OpenBSD. I don't yet include luasec, but this is a step in that direction. I also have my eye on luaossl by William Ahern.
+- [JamPlus 0.3](http://jamplus.org) - An extension of the Perforce jam build system. Once learned, the syntax is easy for building simple c/c++ modules and has been used in very large production build systems. 
+
+### Compatability:
+WinLua R2 works fine along side other WinLua installations, but the install paths are different so it looks a little wonky in the Program Files\WinLua directory. I am running WinLua R1 5.3 along side WinLua R2. That gives me 5.1, 5.3 and 5.4. 
