@@ -1,4 +1,6 @@
 This is the landing point for version and release information.
+ 
+_Note: For the time being Release 1 is still the preferred stable branch._ 
 
 ## Release 2
 ### 2018-05-27: Release 2 - 1805c
