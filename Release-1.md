@@ -1,3 +1,7 @@
+## 2018-09-02 - *1809a*
+
+Lua 5.3 has been updated to 5.3.5. Sol2 is updated to V2.20.4 [Revision 1809a](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201/1809a). I've chosen to update Release 1 because it's the stable installer. 
+
 ## 2018-03-01 - *1803a*
 
 We are pleased to announce the second revision of WinLua R1. [Revision 1803a](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201/1803a) includes the sublime C++ wrapper Sol2. We now also offer WinLua as merge modules to help you deploy your application.
