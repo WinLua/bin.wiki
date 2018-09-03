@@ -5,6 +5,8 @@ This is the landing point for version and release information.
 [Notes](wiki/Release-2#2018-05-27---1805c) | [Bin](https://github.com/WinLua/bin/)
 
 ## Release 1
+### 2018-09-02: Release 1 - 1809a
+[Notes](wiki/Release-1#2018-09-02---1809a) | [Bin](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201/1809a)
 ### 2018-03-01: Release 1 - 1803a
 [Notes](wiki/Release-1#2018-03-01---1803a) | [Bin](https://github.com/WinLua/bin/tree/master/WinLua%20Release%201/1803a)
 ### 2018-02-09: 1802a
