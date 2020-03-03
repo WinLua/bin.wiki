@@ -1,9 +1,14 @@
 This is the landing point for version and release information.
  
-_Note: For the time being Release 1 is still the preferred stable branch._ 
+## Release 3
+### 2020-03-XX: Release 3 - 2003a
+Release 3 is a major upgrade and includes a C compiler for Windows.
+[Notes](wiki/Release-2#2018-05-27---1805c) | [Bin](https://github.com/WinLua/bin/)
+
 
 ## Release 2
 ### 2018-05-27: Release 2 - 1805c
+_Note: Release 2 was abandoned._ 
 [Notes](wiki/Release-2#2018-05-27---1805c) | [Bin](https://github.com/WinLua/bin/)
 
 ## Release 1
