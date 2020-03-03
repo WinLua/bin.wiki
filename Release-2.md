@@ -1,6 +1,6 @@
 ### Release 2 page
 
-_Note: Release 2 was abandoned due to bugs. It was realized this level of customization is outside the scope of what WinLua is trying to achieve. Please see Release 3 for our exciting new distribution._
+_Note: Release 2 was abandoned due to bugs in the Lua interpreter wrapper. Please see Release 3 for our exciting new distribution._
 
 ## 2018-05-27 - *1805c*
 
