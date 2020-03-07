@@ -11,9 +11,9 @@
 - WinLua Compiler (WLC) - A binary distribution of the llvm-mingw project with a fancy vanity-plate executable (wlc32.exe/wlc64.exe).
 
 ## Why llvm-mingw for WinLua
-Lua by itself is less than 1 Mb in size. Lua is not necessarily a general scripting language when used alone, so is best used with the LuaRocks package manager. LuaRocks often needs to build C binaries so a C compiler is required to build some modules. Visual Studio - the Develop tool set created by Microsoft - includes Visual C++ and usually tips in at around 20 GB of disk space (so that's a ratio of 1:20480). The Visual Studio Tools for C++ toolchain - Microsoft's free download - is around 4 GB. **llvm-mingw is ~500 MB**.
+Lua by itself is less than 1 Mb in size. Lua is not necessarily a general scripting language when used alone, so is best used with the LuaRocks package manager. LuaRocks often needs to build C binaries so a C compiler is required to build some modules. Visual Studio - the Develop tool set created by Microsoft - includes Visual C++ and usually tips in at around 20 GB of disk space (so that's a ratio of 1:20480). The Visual Studio Tools for C++ toolchain - Microsoft's free download - is around 4 GB (1:4096). **llvm-mingw is ~500 MB** (1:512).
 
-Don't miss understand me, I use Visual Studio all the time at work. Lua is currently built in Visual Studio and I use Visual Studio to build the installer for this project. But why should I need to cart around and install **twenty gigabytes** of tools if I can use a 500 megabyte tool instead? Visual Studio takes **hours** to download and install. Winlua and the WLC tools takes **10 mintutes**. 
+Don't miss understand me, I use Visual Studio all the time at work. Lua is currently built in Visual Studio and I use Visual Studio to build the installer for this project. But why should I need to cart around and install **twenty gigabytes** of tools just to use Lua if I can use a 500 megabyte tool instead? Visual Studio takes **hours** to download and install. Winlua and the WLC tools takes **10 mintutes**. 
 
 ### llvm-mingw Directory Structure
 
