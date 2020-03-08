@@ -12,7 +12,8 @@ The WinLua project seeks to change that. The goal is to make developing C applic
 
 # Background
 The WinLua Compiler Toolchain is based on the following projects:
-- [LLVM](http://llvm.org/) - The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. Despite its name, LLVM has little to do with traditional virtual machines. The name "LLVM" itself is not an acronym; it is the full name of the project. CLang is the LLVM C/C++ compiler toolchain.
+- [LLVM](http://llvm.org/) - The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. Despite its name, LLVM has little to do with traditional virtual machines. The name "LLVM" itself is not an acronym; it is the full name of the project. 
+- CLang - The LLVM C/C++ compiler toolchain.
 - MINGW - Minimalist GNU for Windows. Mingw is a collection of compiler tools, header files and libraries that allow a developer to write C/C++ against the Microsoft Windows API without the Visual C++/Visual Studio tools. 
 - llvm-mingw - Martin Storsjo's project combines the llvm projects clang (C Language) front end with mingw creating a natural cross compiler toolchain for Windows binaries (or any other standard C library).
 - WinLua Compiler (WLC) - A binary distribution of the llvm-mingw project with a fancy vanity-plate executable (wlc32.exe/wlc64.exe).
