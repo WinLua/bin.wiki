@@ -15,11 +15,11 @@ The WinLua Compiler Toolchain is based on the following projects:
 - [LLVM](http://llvm.org/) - The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. Despite its name, LLVM has little to do with traditional virtual machines. The name "LLVM" itself is not an acronym; it is the full name of the project. 
 - CLang - The LLVM C/C++ compiler toolchain.
 - MINGW - Minimalist GNU for Windows. Mingw is a collection of compiler tools, header files and libraries that allow a developer to write C/C++ against the Microsoft Windows API without the Visual C++/Visual Studio tools. 
-- llvm-mingw - Martin Storsjo's project combines the llvm projects clang (C Language) front end with mingw standard library, creating a natural cross compiler toolchain for Windows binaries (or technically any other standard C library).
-- WinLua Compiler (WLC) - A binary distribution of the llvm-mingw project with a fancy vanity-plate executable (wlc32.exe/wlc64.exe).
+- llvm-mingw - Martin Storsjo's project combines the clang (C Language) front end with the MinGW projects standard library (MingW64), creating a natural cross compiler toolchain for Windows binaries.
+- WinLua Compiler (WLC) - A binary distribution of the llvm-mingw project with custom functionality tuned for the WinLua project. At this point the "tuning" is a fancy vanity-plate executable (wlc32.exe/wlc64.exe).
 
 ## Why llvm-mingw for WinLua
-Lua by itself is less than 1 Mb in size. Lua is not necessarily a general scripting language when used alone, so is best used with the LuaRocks package manager. LuaRocks often needs to build C binaries so a C compiler is required to build some modules. Visual Studio - the Develop tool set created by Microsoft - includes Visual C++ and usually tips in at around 20 GB of disk space (so that's a ratio of 1:20480). The Visual Studio Tools for C++ toolchain - Microsoft's free download - is around 4 GB (1:4096). **llvm-mingw is ~500 MB** (1:512).
+Lua by itself is less than 1 Mb in size. Lua is not necessarily a general scripting language when used alone, so is best used with the LuaRocks package manager. LuaRocks often needs to build C binaries so a C compiler is required to build some modules. Visual Studio - which includes Visual C++ - usually tips in at around 20 GB of disk space (so that's a ratio of 1:20480). The Visual Studio Tools for C++ toolchain - Microsoft's free download - is around 4 GB (1:4096). **llvm-mingw is ~500 MB** (1:512).
 
 Don't miss understand me, I use Visual Studio all the time at work. WinLua is currently built using Visual Studio and I use Visual Studio to build the installer for this project. But why should I need to cart around and install **twenty gigabytes** of tools just to use Lua if I can use a 500 megabyte tool instead? Visual Studio takes **hours** to download and install. Winlua and the WLC tools takes **10 mintutes**. 
 
