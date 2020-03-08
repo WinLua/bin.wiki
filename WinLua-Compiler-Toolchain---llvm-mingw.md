@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 A long standing complaint of mine in the Lua/Windows ecosystem has been the difficulty with using a C toolchain on Windows. Using C requires either a very large installation of Visual Studio with all it's complexities, or the daunting setup of the GNU mingw C toolchain. The WinLua project seeks to change that. The goal is to make developing C applications on Windows "easy" and present a C language environment tuned for Lua. WinLua Release 3 introduces a complete C toolchain for building executables on Windows 10. The full WinLua R3 installation is 552 MB and includes everything you need to build Lua modules, Lua C Modules and C/C++ applications that integrate Lua. 
 
 ## Definitions
